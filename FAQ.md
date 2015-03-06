@@ -28,6 +28,6 @@ In the last months AFCache has evolved to something like a cache package managem
 ### If I requested the URL "http://www.artifacts.de/" in a UIWebView, is it possible for AFCache to cache the responses from the implicit requests made from within the UIWebView?
 
 Yes. All implicit requests done by the UIWebView will be dispatched to NSURLCache (or a subclass of it), if registered.
-See PackagingDemoController.m, which displays an UIWebView (wikipedia inverted again). The cache has been prefilled before via a package (hosted at  @"http://www.artifacts.de/afcache/demopackage.zip"),then taken into offline mode. If you would examine the package you'll discover the inverted wikipedia logo and a manifest file containing expiry information. 
+See PackagingDemoController.m, which displays an UIWebView (wikipedia inverted again). The cache has been prefilled before via a package (hosted at "http://www.artifacts.de/afcache/demopackage.zip"), then taken into offline mode. If you would examine the package you'll discover the inverted wikipedia logo and a manifest file containing expiry information. 
 Note: you don't have to use these packages by any means, but they might be handy if you want to transfer a bunch of files to the client for offline access.
 If you just want AFCache to store your files, register it like described above at everything should work.
